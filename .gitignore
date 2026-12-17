@@ -1,0 +1,9 @@
+config/settings.ini
+.env
+logs/*.log
+!logs/json_xml_parser.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
